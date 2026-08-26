@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+/* ===== Web Story keyframes + fonts ===== */
+@keyframes wsFadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes wsSlideLeft {
+  from { opacity: 0; transform: translateX(34px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes wsZoom {
+  from { opacity: 0; transform: scale(0.88); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes wsFlip {
+  from { opacity: 0; transform: perspective(700px) rotateY(-28deg); }
+  to { opacity: 1; transform: perspective(700px) rotateY(0); }
+}
+@keyframes wsBounce {
+  0% { opacity: 0; transform: translateY(26px) scale(0.92); }
+  60% { opacity: 1; transform: translateY(-7px) scale(1.03); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes wsFloat {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(26px, -22px); }
+}
+@keyframes wsProgress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+/* Slim scrollbars for the category pill row */
+::-webkit-scrollbar {
+  height: 6px;
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
