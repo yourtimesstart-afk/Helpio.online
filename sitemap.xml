@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml — Helpio
+  Publisher: Cropzeq Technologies | Mr. Mukeshkumar Parmar
+  Contact: yourtimesstart@gmail.com
+  Domain: https://www.helpio.online
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.helpio.online/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/disclaimer</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/cookies</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.helpio.online/#/sitemap</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- ===== Blog index ===== -->
+  <url>
+    <loc>https://www.helpio.online/#/blog</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ===== Web Stories index (USA, Brazil, India) ===== -->
+  <url>
+    <loc>https://www.helpio.online/#/stories</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- USA Web Stories -->
+  <url><loc>https://www.helpio.online/#/stories/911-vs-988-usa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/stalkerware-phone-usa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/romance-scam-red-flags-usa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/domestic-violence-exit-plan-usa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/save-these-5-numbers-usa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <!-- Brazil Web Stories -->
+  <url><loc>https://www.helpio.online/#/stories/cvv-188-brazil-lifeline</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/ligue-180-brazil-women</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/pix-scam-brazil</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/disque-100-brazil-children</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/emergency-numbers-brazil-quick</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <!-- India Web Stories -->
+  <url><loc>https://www.helpio.online/#/stories/digital-arrest-scam-india</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/tele-manas-14416-india</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/india-emergency-numbers-decoded</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/women-helpline-181-india</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/stories/railway-safety-139-182-india</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- ===== Blog articles: United States ===== -->
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-us</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-us</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-us</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-us</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-us</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- ===== Blog articles: India ===== -->
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-in</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-in</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-in</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-in</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-in</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- ===== Blog articles: United Kingdom ===== -->
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-gb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-gb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-gb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-gb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-gb</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <!-- ===== Blog articles: Canada / Australia / UAE / Germany ===== -->
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-ca</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-ca</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-ca</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-ca</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-ca</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-au</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-au</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-au</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-au</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-au</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-ae</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-ae</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-ae</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-ae</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-ae</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+
+  <url><loc>https://www.helpio.online/#/blog/emergency-numbers-de</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/suicide-crisis-hotline-de</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/child-helpline-de</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/report-cyber-crime-de</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.helpio.online/#/blog/domestic-violence-women-helpline-de</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+</urlset>
